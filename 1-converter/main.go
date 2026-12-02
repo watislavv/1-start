@@ -3,13 +3,13 @@ package main
 import "fmt"
 
 func main() {
-	pages := 320
-	weight := 0.45
-	title := "Мастер и Маргарита"
-	var available bool = true
+	const USDtoEUR float64 = 0.92
+	const USDtoRUB float64 = 83.04
 
-	fmt.Println("Страниц:", pages)
-	fmt.Println("Вес:", weight)
-	fmt.Println("Название:", title)
-	fmt.Println("В наличии:", available)
+	const EURtoRUB float64 = USDtoRUB / USDtoEUR
+
+	fmt.Printf("Курс USD в EUR: %.2f\n", USDtoEUR)
+	fmt.Printf("Курс USD в RUB: %.2f\n", USDtoRUB)
+	fmt.Printf("Курс EUR в RUB: %.2f\n", EURtoRUB)
+
 }
