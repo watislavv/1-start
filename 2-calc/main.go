@@ -84,5 +84,5 @@ func calculateMed(numbers []float64) float64 {
 	if count%2 != 0 {
 		return sortedNumbers[med]
 	}
-	return (sortedNumbers[med-1] + sortedNumbers[med]/2.0)
+	return ((sortedNumbers[med-1] + sortedNumbers[med]) / 2.0)
 }
