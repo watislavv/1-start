@@ -17,12 +17,13 @@ func main() {
 	}
 
 	info := os.Args[1]
-	numbersStr := strings.Join(os.Args[2:], "")
+	numbersStr := strings.Join(os.Args[2:], ",")
 
 	numbers, err := parseInfo(numbersStr)
 
 	if err != nil {
 		fmt.Printf("Ошибка ввода данных : %v\n", err)
+		return
 	}
 
 	switch strings.ToUpper(info) {
@@ -84,5 +85,5 @@ func calculateMed(numbers []float64) float64 {
 	if count%2 != 0 {
 		return sortedNumbers[med]
 	}
-	return ((sortedNumbers[med-1] + sortedNumbers[med]) / 2.0)
+	return (sortedNumbers[med-1] + sortedNumbers[med]) / 2.0
 }
